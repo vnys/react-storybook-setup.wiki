@@ -1,0 +1,1 @@
+- Add component name to commitlint-config
